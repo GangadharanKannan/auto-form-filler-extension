@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto Form Filler</title>
+  <style>
+    body{
+      width:260px;
+      font-family: Arial;
+      padding:10px;
+    }
+
+    input{
+      width:100%;
+      margin-bottom:8px;
+      padding:6px;
+    }
+
+    button{
+      width:100%;
+      padding:8px;
+      margin-top:6px;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<h3>Auto Form Filler</h3>
+
+<div id="formSection">
+
+<input id="name" placeholder="Full Name">
+<input id="firstName" placeholder="First Name">
+<input id="lastName" placeholder="Last Name">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Phone">
+<input id="password" placeholder="Password">
+<input id="address" placeholder="Address">
+<input id="city" placeholder="City">
+<input id="pincode" placeholder="Pincode">
+
+<button id="saveBtn">Save Details</button>
+
+</div>
+
+<div id="actionSection" style="display:none">
+
+<button id="fillBtn">Fill Form</button>
+<button id="editBtn">Edit Details</button>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
